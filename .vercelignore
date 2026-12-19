@@ -1,0 +1,7 @@
+output/
+.npm-cache/
+.playwright-cli/
+dist/
+out/
+.next/
+.env*

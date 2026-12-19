@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.next/
+out/
+next-env.d.ts
+output/
+.npm-cache/
+.playwright-cli/
+.vercel/
+.env
+.env.*
+*.local
+*.log
+*.tsbuildinfo
